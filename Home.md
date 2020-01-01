@@ -26,6 +26,7 @@ http://34.97.246.7:3000/
 
 ## Profile
 [프로필 조회](https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)<br/>
+[프로필 한 줄 소개 수정](https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%ED%95%9C-%EC%A4%84-%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95)<br/>
 
 ## Letter
 
