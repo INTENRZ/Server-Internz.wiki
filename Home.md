@@ -14,6 +14,7 @@ http://34.97.246.7:3000/
 [스토리 최신순 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%A1%B0%ED%9A%8C)<br/>
 [스토리 조회순 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C%EC%88%9C-%EC%A1%B0%ED%9A%8C)<br/>
 [스토리 카테고리 설정 후 (조회순/최신순) 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%84%A4%EC%A0%95-%ED%9B%84-(%EC%A1%B0%ED%9A%8C%EC%88%9C-%EC%B5%9C%EC%8B%A0%EC%88%9C)-%EC%A1%B0%ED%9A%8C)
+[스토리 내용 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%82%B4%EC%9A%A9-%EC%A1%B0%ED%9A%8C)
 
 ## Scrap
 
