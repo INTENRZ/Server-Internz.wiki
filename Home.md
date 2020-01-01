@@ -11,6 +11,7 @@ http://34.97.246.7:3000/
 ## Timeline
 
 ## Story
+[스토리 최신순 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%A1%B0%ED%9A%8C)
 
 ## Scrap
 
