@@ -38,6 +38,14 @@ http://34.97.246.7:3000/
 
 ## Letter
 
+[쪽지 내용 조회](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-내용-조회)
+
+[쪽지 목록 조회](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-목록-조회)
+
+[쪽지 보내기](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-보내기)
+
+[쪽지 삭제](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-삭제)
+
 ## Job
 [공고 전체 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)<br/>
 [지난 공고 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%A7%80%EB%82%9C-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C)<br/>
