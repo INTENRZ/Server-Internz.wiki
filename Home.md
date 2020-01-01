@@ -20,7 +20,7 @@ http://34.97.246.7:3000/
 
 ## Job
 
-## Home
+## Main
 
 ## Follow
 
