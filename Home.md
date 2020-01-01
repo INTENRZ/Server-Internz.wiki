@@ -1,1 +1,28 @@
-Welcome to the Server-Internz wiki!
+# :computer: INTERNZ Server WIKI :computer:
+
+Welcome to the Server-Internz wiki :blue_heart:
+
+## BASE URL
+
+http://34.97.246.7:3000/
+
+## User
+
+## Timeline
+
+## Story
+
+## Scrap
+
+## Profile
+
+## Letter
+
+## Job
+
+## Home
+
+## Follow
+
+## Calender
+
