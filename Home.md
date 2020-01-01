@@ -21,7 +21,7 @@ http://34.97.246.7:3000/
 ## Job
 
 ## Main
-
+메인 홈 조회하기
 ## Follow
 
 ## Calender
