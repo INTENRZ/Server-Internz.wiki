@@ -10,7 +10,7 @@ http://34.97.246.7:3000/
 [회원가입1](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%851)<br/>
 [회원가입2](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%852)<br/>
 [로그인](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)<br/>
-[관심 직군 및 한 줄 소개 및 프로필 작성]()
+[관심 직군 및 한 줄 소개 및 프로필 작성](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B4%80%EC%8B%AC-%EC%A7%81%EA%B5%B0-%EB%B0%8F-%ED%95%9C%EC%A4%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EC%9E%91%EC%84%B1)
 
 ## Timeline
 
@@ -29,6 +29,9 @@ http://34.97.246.7:3000/
 ## Letter
 
 ## Job
+[공고 전체 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
+[지난 공고 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%A7%80%EB%82%9C-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C)
+[공고 필터 적용](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)
 
 ## Main
 [메인 홈](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A9%94%EC%9D%B8-%ED%99%88)
