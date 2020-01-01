@@ -7,7 +7,7 @@ Welcome to the Server-Internz wiki :blue_heart:
 http://34.97.246.7:3000/
 
 ## User
-
+[회원가입1](https://github.com/INTENRZ/Server-Internz.wiki.git)
 ## Timeline
 
 ## Story
