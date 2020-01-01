@@ -17,6 +17,7 @@ http://34.97.246.7:3000/
 [프로필 타임라인 수정](https://github.com/INTENRZ/Server-Internz/wiki/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%88%98%EC%A0%95)<br/>
 [프로필 타임라인 작성](https://github.com/INTENRZ/Server-Internz/wiki/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%9E%91%EC%84%B1)<br/>
 [프로필 타임라인 삭제](https://github.com/INTENRZ/Server-Internz/wiki/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%82%AD%EC%A0%9C)<br/>
+[프로필 타임라인 작성](https://github.com/INTENRZ/Server-Internz/wiki/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%9E%91%EC%84%B1)
 
 ## Story
 [스토리 최신순 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%A1%B0%ED%9A%8C)<br/>
