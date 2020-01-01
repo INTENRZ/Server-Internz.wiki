@@ -25,7 +25,7 @@ http://34.97.246.7:3000/
 ## Scrap
 
 ## Profile
-[프로필 조회]([https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C](https://github.com/INTENRZ/Server-Internz/wiki/프로필-조회))<br/>
+[프로필 조회](https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)<br/>
 
 ## Letter
 
