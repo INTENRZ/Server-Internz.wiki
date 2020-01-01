@@ -28,6 +28,7 @@ http://34.97.246.7:3000/
 [스토리 댓글 생성](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%8C%93%EA%B8%80-%EC%83%9D%EC%84%B1)
 
 ## Scrap
+[스크랩 하기](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%81%AC%EB%9E%A9-%ED%95%98%EA%B8%B0)<br/>
 
 ## Profile
 [프로필 조회](https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)<br/>
