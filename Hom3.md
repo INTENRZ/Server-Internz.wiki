@@ -1,6 +1,6 @@
 # :computer: INTERNZ Server WIKI :computer:
 
-Welcome to the Server-Internz wiki:blue_heart:
+Welcome to the Server-Internz wiki :blue_heart:
 
 ## BASE URL
 
