@@ -30,6 +30,7 @@ http://34.97.246.7:3000/
 ## Scrap
 [스크랩 하기](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%81%AC%EB%9E%A9-%ED%95%98%EA%B8%B0)<br/>
 [스크랩한 스토리 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%81%AC%EB%9E%A9%ED%95%9C-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)<br/>
+[스크랩 삭제](https://github.com/INTENRZ/Server-Internz/wiki/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%82%AD%EC%A0%9C)
 
 ## Profile
 [프로필 조회](https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)<br/>
