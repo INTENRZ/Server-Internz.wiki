@@ -50,7 +50,7 @@ http://34.97.246.7:3000/
 [팔로우 하기](https://github.com/INTENRZ/Server-Internz/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-%ED%95%98%EA%B8%B0)<br/>
 [팔로워 리스트](https://github.com/INTENRZ/Server-Internz/wiki/%ED%8C%94%EB%A1%9C%EC%9B%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8)<br/>
 [팔로잉 리스트](https://github.com/INTENRZ/Server-Internz/wiki/%ED%8C%94%EB%A1%9C%EC%9E%89-%EB%A6%AC%EC%8A%A4%ED%8A%B8)<br/>
-
+[팔로우 취소](https://github.com/INTENRZ/Server-Internz/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
 
 ## Calender
 [날짜별 공고 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%EB%82%A0%EC%A7%9C%EB%B3%84-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C)<br/>
