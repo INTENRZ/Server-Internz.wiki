@@ -9,7 +9,8 @@ http://34.97.246.7:3000/
 ## User
 [회원가입1](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%851)<br/>
 [회원가입2](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%852)<br/>
-[로그인]()
+[로그인](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)<br/>
+[관심 직군 및 한 줄 소개 및 프로필 작성]()
 
 ## Timeline
 
