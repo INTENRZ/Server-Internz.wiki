@@ -25,13 +25,14 @@ http://34.97.246.7:3000/
 ## Scrap
 
 ## Profile
+[프로필 조회]([https://github.com/INTENRZ/Server-Internz/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C](https://github.com/INTENRZ/Server-Internz/wiki/프로필-조회))<br/>
 
 ## Letter
 
 ## Job
-[공고 전체 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
-[지난 공고 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%A7%80%EB%82%9C-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C)
-[공고 필터 적용](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)
+[공고 전체 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)<br/>
+[지난 공고 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EC%A7%80%EB%82%9C-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C)<br/>
+[공고 필터 적용](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B3%B5%EA%B3%A0-%ED%95%84%ED%84%B0-%EC%A1%B0%ED%9A%8C)<br/>
 
 ## Main
 [메인 홈](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A9%94%EC%9D%B8-%ED%99%88)
