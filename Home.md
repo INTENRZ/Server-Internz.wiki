@@ -21,7 +21,7 @@ http://34.97.246.7:3000/
 ## Job
 
 ## Main
-[메인 홈](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A9%94%EC%9D%B8-%ED%99%88-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+[메인 홈](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A9%94%EC%9D%B8-%ED%99%88)
 ## Follow
 
 ## Calender
