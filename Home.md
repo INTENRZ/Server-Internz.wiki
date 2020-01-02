@@ -39,11 +39,8 @@ http://34.97.246.7:3000/
 ## Letter
 
 [쪽지 내용 조회](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-내용-조회)
-
 [쪽지 목록 조회](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-목록-조회)
-
 [쪽지 보내기](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-보내기)
-
 [쪽지 삭제](https://github.com/INTENRZ/Server-Internz/wiki/쪽지-삭제)
 
 ## Job
