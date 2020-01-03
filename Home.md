@@ -10,7 +10,8 @@ http://34.97.246.7:3000/
 [회원가입1](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%851)<br/>
 [회원가입2](https://github.com/INTENRZ/Server-Internz/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%852)<br/>
 [로그인](https://github.com/INTENRZ/Server-Internz/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)<br/>
-[관심 직군 및 한 줄 소개 및 프로필 작성](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B4%80%EC%8B%AC-%EC%A7%81%EA%B5%B0-%EB%B0%8F-%ED%95%9C%EC%A4%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EC%9E%91%EC%84%B1)
+[관심 직군 및 한 줄 소개 및 프로필 작성](https://github.com/INTENRZ/Server-Internz/wiki/%EA%B4%80%EC%8B%AC-%EC%A7%81%EA%B5%B0-%EB%B0%8F-%ED%95%9C%EC%A4%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%ED%94%84%EB%A1%9C%ED%95%84-%EC%9E%91%EC%84%B1)<br/>
+[닉네임 조회](https://github.com/INTENRZ/Server-Internz/wiki/%EB%8B%89%EB%84%A4%EC%9E%84)
 
 ## Timeline
 [프로필 타임라인 조회](https://github.com/INTENRZ/Server-Internz/wiki/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8-%EC%A1%B0%ED%9A%8C)<br/>
